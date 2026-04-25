@@ -1,0 +1,8 @@
+*.o
+*.bin
+*.hex
+*.map
+__pycache__/
+*.pyc
+.env
+venv/
